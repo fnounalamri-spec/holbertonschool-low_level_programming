@@ -8,3 +8,4 @@ Project about function pointers in C.
 | --- | --- |
 | `function_pointers.h` | Header file with function prototypes |
 | `0-print_name.c` | `print_name` - prints a name using a function pointer |
+| `1-array_iterator.c` | `array_iterator` - executes a function on each element of an array |
